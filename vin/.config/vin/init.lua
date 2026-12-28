@@ -17,7 +17,7 @@ vin.keymap.set("n", "<C-a>", "<C-w>")
 vin.keymap.set("t", "<C-a>", "<C-\\><C-o><C-w>")
 
 vin.command("Today", function()
-  vin.project.open(os.date("daily/%Y-%m-%d.md"), { create = true })
+  vin.project.open(os.date(".Oculto/Journaling/%d-%m-%Y.md"), { create = true })
 end, { label = "today's note" })
 
 vin.opt.wikigert_sync_interval = 1
