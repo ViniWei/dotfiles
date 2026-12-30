@@ -6,6 +6,7 @@ vin.opt.drawing_folder = ".Oculto/Excalidraw"
 vin.opt.leader = "<Space>"
 vin.keymap.set("n", "<leader>e", ":Explore<CR>")
 vin.keymap.set("n", "<leader>p", vin.cmd.project)
+vin.keymap.set("n", "<leader>h", "<C-w>n:Terminal herdr<CR>")
 
 vin.keymap.set("n", "<C-d>", "<C-d>zz")
 vin.keymap.set("n", "<C-u>", "<C-u>zz")
