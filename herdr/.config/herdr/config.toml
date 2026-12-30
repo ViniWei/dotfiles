@@ -1,0 +1,26 @@
+onboarding = false
+
+# Vin's colors (from Vin's src/style.css), on top of the base theme.
+[theme.custom]
+accent = "#cc5a74"
+panel_bg = "#181818"
+sidebar_bg = "#141414"
+active_row_bg = "#5e2130"
+selection_bg = "#4a2832"
+surface0 = "#2a2627"
+surface1 = "#3b3637"
+surface_dim = "#2c2829"
+overlay0 = "#706a6a"
+overlay1 = "#a59a98"
+text = "#e6e2de"
+subtext0 = "#b8aeae"
+mauve = "#dd9dab"
+green = "#9dbb7c"
+yellow = "#e6b450"
+red = "#ff8570"
+blue = "#96a6c8"
+teal = "#7fb8b0"
+peach = "#d99a62"
+
+[ui]
+status_indicators = "symbols"
