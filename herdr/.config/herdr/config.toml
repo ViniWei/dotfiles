@@ -23,4 +23,5 @@ teal = "#7fb8b0"
 peach = "#d99a62"
 
 [ui]
+window_title = ""
 status_indicators = "symbols"
