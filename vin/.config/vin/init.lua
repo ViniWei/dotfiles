@@ -36,3 +36,9 @@ vin.opt.wikigert_templates = {
 vin.opt.wikigert_captures = {
   i = "GTD/Inbox.md",
 }
+
+vin.opt.wikigert_review = {
+  "GTD/Inbox.md",
+  "GTD/Executável/",
+  "Zettelkasten/Provisórias/",
+}
